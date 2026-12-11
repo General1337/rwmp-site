@@ -1,0 +1,8 @@
+Rimworld Multiplayer Privacy Notice
+
+The mod can automatically send player names, Steam IDs, device and mod details, 
+and gameplay, connection and performance data to General1337 to fix bugs 
+and improve the mod. Reports you submit can also include your
+description, a screenshot, recent game activity and a linked host report.
+
+https://discord.gg/92jb2ZQAaC
