@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get the Rimworld Multiplayer mod and check compatibility before your next game with friends.">
+  <meta name="theme-color" content="#161513">
+  <title>RWMP · Play together</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="compatibility.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./" aria-label="RWMP home">RW<span>MP</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#compatibility">Compatibility</a>
+        <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3825809806">Steam Workshop <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="intro-title">
+      <div class="intro">
+        <h1 id="intro-title">Play RimWorld<br class="desktop-break"> <em>together.</em></h1>
+        <p>With Rimworld Multiplayer, you and your friends can run one settlement together or build your own in a shared world.</p>
+        <div class="actions">
+          <a class="button primary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3825809806">Get the mod <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#compatibility">Check a mod <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="gameplay">
+        <img src="shared-settlement.jpg" width="1280" height="720" alt="Pawns and color-coded player cursors around a shared settlement">
+        <figcaption>A shared settlement in Rimworld Multiplayer</figcaption>
+      </figure>
+    </section>
+
+    <section id="compatibility" class="wrap compatibility" aria-labelledby="compatibility-title">
+      <div class="section-intro">
+        <h2 id="compatibility-title">Will my mods work?</h2>
+        <p>Check what has been tested before starting a game.</p>
+      </div>
+      <div class="lookup">
+        <form id="mod-search" role="search" hidden>
+          <label for="mod-name">Mod name or Steam Workshop ID</label>
+          <div class="search-field">
+            <input id="mod-name" name="mod" type="search" placeholder="Try Allow Tool" autocomplete="off" enterkeyhint="search">
+            <button type="submit" class="button primary">Search</button>
+          </div>
+        </form>
+        <p id="search-status" role="status"></p>
+        <ul id="results" class="results" aria-label="Matching mods" hidden></ul>
+        <a class="text-link" href="https://github.com/General1337/RimworldMP-Compatibility/blob/main/COMPATIBILITY.md">View the full compatibility list <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>This mod is unofficial and is not endorsed by Ludeon.</p>
+      <a href="https://github.com/General1337/RimworldMP-Compatibility">For mod authors <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
