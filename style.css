@@ -53,7 +53,7 @@ h1 {
   letter-spacing: -.062em;
   line-height: .99;
 }
-h1 em { color: var(--amber); }
+h1 span { color: var(--amber); }
 .intro p {
   max-width: 35ch;
   margin-top: 1.5rem;
@@ -127,7 +127,6 @@ h2 { font-size: clamp(2.1rem, 3.5vw, 3.5rem); letter-spacing: -.04em; line-heigh
 @media (max-width: 48rem) {
   .hero, .compatibility { grid-template-columns: 1fr; }
   .hero { row-gap: 2rem; }
-  .desktop-break { display: none; }
 }
 
 @media (max-width: 32rem) {
