@@ -1,9 +1,34 @@
 Rimworld Multiplayer Privacy Notice
 
-The mod can automatically send player names, Steam IDs, device and mod details, 
-and gameplay, connection and performance data to General1337 to fix bugs 
-and improve the mod. Reports you submit can also include your
-description, a screenshot, recent game activity and a linked host report.
-Telemetry is mandatory while the mod is enabled. Users who do not wish to participate must disable or uninstall the mod.
+Effective December 11, 2026
 
+General1337 operates Rimworld Multiplayer and uses the information below to run and protect its online features, investigate bugs and crashes, understand how people use the mod, and improve it.
+
+What the mod sends automatically
+
+The mod can send your Steam or in-game display name, Steam ID when available, a code that identifies your mod installation, country, language, device and system details, game and mod versions, and your installed mod list. It also sends information about your sessions, gameplay, connections, performance and errors. A crash report can include game logs, session details and a copy of a recent saved game, and can be sent the next time you launch the game.
+
+What you send in a report
+
+If you submit a report, it can include your description, any contact details you provide, a screenshot, logs, recent game activity, a saved game and a linked report or game data from the host. Reports from a shared session can contain other players' display names and shared game data.
+
+Who receives the information
+
+The project developer and authorized maintainers use this information. Cloudflare handles network requests and hosts the services and storage used to receive statistics and reports. The service processes IP addresses to help limit abuse and determine an approximate country. Cloudflare may process data in other countries. In a multiplayer game, the host and other players receive the information needed to play together. If you use Steam multiplayer, Valve provides Steam lobby and networking services.
+
+The mod does not enable third-party tracking of your activity across unrelated websites or services. Browser Do Not Track settings do not control collection by the mod.
+
+How long we keep it
+
+Retention varies by record. Some session histories expire after inactivity. Reports and archived copies can be kept longer for troubleshooting and following issues over time. Some records have no automatic expiration.
+
+Your choices and privacy requests
+
+Automatic data collection is part of using the mod. Disable or uninstall it to stop future automatic uploads from your copy. To ask about information already received, request access, correction or deletion, or appeal a decision where applicable, contact General1337 privately through the project Discord. Include the report ID if you have one. We may need to verify your identity before acting on a request. Where applicable, you can also complain to your privacy regulator.
+
+Project Discord
 https://discord.gg/92jb2ZQAaC
+
+Policy changes
+
+We will update the effective date here and announce material changes in the project Discord.
