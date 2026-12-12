@@ -10,16 +10,14 @@ What you send in a report:
 If you submit a report, it can include your description, any contact details you provide, a screenshot, logs, recent game activity, a saved game. Reports from a shared session can contain other players' display names.
 Who receives the information
 
-The project developer use this information to improve mod stability. Cloudflare handles network requests and hosts the services and storage used to receive statistics and reports. In a multiplayer game, the host and other players receive the information needed to play together. If you use Steam multiplayer, Valve provides Steam lobby and networking services.
+The project developer use this information to improve mod stability and improve gameplay. Cloudflare handles network requests and hosts the services and storage used to receive statistics and reports. In a multiplayer game, the host and other players receive the information needed to play together. If you use Steam multiplayer, Valve provides Steam lobby and networking services.
 
 The mod does not enable third-party tracking of your activity across unrelated websites or services.
 
-How long we keep it
-
+How long we keep it:
 Retention varies by record. Some session histories expire after inactivity. Reports and archived copies can be kept longer for troubleshooting and following issues over time.
 
-Your choices and privacy requests
-
+Your choices and privacy requests:
 Automatic data collection is part of using the mod. Disable or uninstall it to stop future automatic uploads from your copy. To ask about information already received, request access, correction or deletion, or appeal a decision where applicable, contact General1337 privately through the project Discord. Include the report ID if you have one.
 
 Project Discord:
