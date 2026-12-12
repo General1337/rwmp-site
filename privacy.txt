@@ -4,7 +4,7 @@ December 11, 2026
 General1337 operates Rimworld Multiplayer and uses the information below to run and protect its online features, investigate bugs and crashes, understand how people use the mod, and improve it.
 
 What the mod sends automatically:
-The mod can send your Steam or in-game display name, a code that identifies your mod installation, country, language, device and system details, game and mod versions, and your installed mod list. It also sends information about your sessions, gameplay, connections, performance and errors. A crash report can include game logs, session details and a copy of a recent multiplayer saved game.
+The mod can send your Steam user ID number or in-game display name, a code that identifies your mod installation, country, language, device and system details, game and mod versions, and your installed mod list. It also sends information about your sessions, gameplay, connections, performance and errors. A crash report can include game logs, session details and a copy of a recent multiplayer saved game.
 
 What you send in a report:
 If you submit a report, it can include your description, any contact details you provide, a screenshot, logs, recent game activity, a saved game. Reports from a shared session can contain other players' display names.
